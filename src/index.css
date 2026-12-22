@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #10131a; color: #eef0f5; }
+.app { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
+h1 { font-size: 1.6rem; }
+.filters, .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { background: #222838; color: inherit; border: 1px solid #3a4258; border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+.chip:hover { border-color: #7aa2ff; }
+.chip.active { background: #7aa2ff; color: #0b1020; border-color: #7aa2ff; }
+.preview { background: #181d29; border-radius: 14px; overflow: hidden; }
+.stage { position: relative; }
+.stage img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 1.1rem; cursor: pointer; }
+.arrow:hover { background: rgba(0, 0, 0, 0.85); }
+.left { left: 12px; }
+.right { right: 12px; }
+.caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 14px 18px; }
+.caption p, .counter { color: #a9b1c6; }
+.thumbs { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 16px; }
+.thumb { width: 100%; background: #181d29; color: inherit; border: 2px solid transparent; border-radius: 10px; overflow: hidden; cursor: pointer; }
+.thumb img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.thumb span { display: block; padding: 6px; font-size: 0.85rem; }
+.thumb.active { border-color: #7aa2ff; }
+.lightbox { position: fixed; inset: 0; z-index: 10; background: rgba(0, 0, 0, 0.92); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.lightbox figure { width: min(100%, 1100px); text-align: center; }
+.lightbox img { max-width: 100%; max-height: 72vh; border-radius: 8px; }
+.lightbox figcaption { margin: 12px 0; }
+.lightbox .controls { justify-content: center; }
+.close { position: absolute; top: 12px; right: 20px; background: none; border: 0; color: #fff; font-size: 2.4rem; cursor: pointer; }
